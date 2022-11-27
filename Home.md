@@ -16,4 +16,18 @@ Zum Aufbau zusätzlich:
 
 
 ## Schaltung
-Verbindung vom Arduino zur Schrittmotorsteuerung ist beschrieben bei .
+Verbindung vom Arduino zur Schrittmotorsteuerung ist [hier](https://github.com/hazet42/Adventskalender/wiki/Anbindung-Schrittmotorsteuerung) beschrieben.
+
+
+## Software
+
+### Programmierumgebung
+Das Arduino Board kann in der Arduino IDE programmiert werden. Dazu ist das entsprechende Board (in unserem Fall Arduino UNO als Entwicklungsboard zu selektieren. 
+
+Für die Schrittmotoren-Board ist zusätzlich aus der Bibliothek das Modul 
+
+`28BYJ-48`
+
+(CheapStepper bei Tyler Henry) zu installieren. Bibliothek --> Suche nach "28BYJ-48" --> Installieren.
+
+
