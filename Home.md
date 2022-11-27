@@ -13,3 +13,7 @@ Achtung: Laserpointer Klasse 2: nicht direkt in den Strahl schauen.
 Zum Aufbau zusätzlich:
 * Holzplatte für die Montage
 * Heißklebepistole
+
+
+## Schaltung
+Verbindung vom Arduino zur Schrittmotorsteuerung ist beschrieben bei .
