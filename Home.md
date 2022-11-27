@@ -30,4 +30,8 @@ Für die Schrittmotoren-Board ist zusätzlich aus der Bibliothek das Modul
 
 (CheapStepper bei Tyler Henry) zu installieren. Bibliothek --> Suche nach "28BYJ-48" --> Installieren.
 
+Für das Upload muss der Port ausgewählt werden. In meinem Fall mit dem Port an der USB-Schnittstelle des MacBook ist das 
 
+`/dev/cu.usbmodem1201 (Arduino Uno)`
+
+der unter Tools --> Port ausgewählt werden kann.
