@@ -4,6 +4,8 @@ Die Anbindung ist beschrieben unter [Anleitung bei Reichelt.de](https://cdn-reic
 
 Um zwei Stepper-Motoren anschließen zu können, werden einmal die Pins 8-9-10-11, für den zweiten die Pins 2-3-4-5 verwendet:
 
-`// Define the two steppers on different pins:
-CheapStepper stepperX (8,9,10,11);
-CheapStepper stepperY (2,3,4,5);`
+`// Define the two steppers on different pins:`
+
+`CheapStepper stepperX (8,9,10,11);`
+
+`CheapStepper stepperY (2,3,4,5);`
