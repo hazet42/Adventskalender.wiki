@@ -1,2 +1,2 @@
-1. Fahre auf Referenzposition
-2. Korrigiere Tag
+1. Fahre auf Referenzposition (noch nicht implementiert)
+2. Korrigiere Tag (implementiert)
