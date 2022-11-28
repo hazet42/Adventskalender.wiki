@@ -44,3 +44,8 @@ Das Programm akzeptiert Eingaben vom USB-Serialport. Solange keine Eingabe erfol
   // Positionierung der Spiegel abhängig vom Datum
 }`
 
+Wenn eine Eingabe erfolgt werden verschiedene Kommandos ausgeführt:
+
+`int val = Serial.read() - '0';
+  if (val == 1) {...}`
+
