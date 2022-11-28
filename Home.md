@@ -49,3 +49,4 @@ Wenn eine Eingabe erfolgt werden [verschiedene Befehle](https://github.com/hazet
 `int val = Serial.read() - '0';
   if (val == 1) {...}`
 
+(**Achtung:** Der Serial Monitor muss auf "No Line Ending" gestellt sein, sonst funktioniert die Eingabe nicht korrekt).
