@@ -44,7 +44,7 @@ Das Programm akzeptiert Eingaben vom USB-Serialport. Solange keine Eingabe erfol
   // Positionierung der Spiegel abhängig vom Datum
 }`
 
-Wenn eine Eingabe erfolgt werden verschiedene Kommandos ausgeführt:
+Wenn eine Eingabe erfolgt werden [verschiedene Befehle](https://github.com/hazet42/Adventskalender/wiki/Befehlssatz-zum-Einrichten-des-Adventskalenders) ausgeführt:
 
 `int val = Serial.read() - '0';
   if (val == 1) {...}`
