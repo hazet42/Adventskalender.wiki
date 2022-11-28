@@ -38,7 +38,7 @@ der unter Tools --> Port ausgewählt werden kann.
 
 
 ### Programmstruktur
-Das Programm akzeptiert Eingaben vom USB-Serialport. Solange keine Eingabe erfolgt führt das Programm die Endlosschleife aus, die mittels arduino_timer alle 24 Stunden den Tageszähler um 1 weiterzählt und die Position der Schrittmotoren auf die in der Tabelle eingetragenen Positionen fährt:
+Das Programm akzeptiert Eingaben vom USB-Serialport. Solange keine Eingabe erfolgt führt das Programm die Endlosschleife aus, die mittels [arduino-timer](https://github.com/hazet42/Adventskalender/wiki/Datumseinstellung-via-Arduino-Timer) alle 24 Stunden den Tageszähler um 1 weiterzählt und die Position der Schrittmotoren auf die in der Tabelle eingetragenen Positionen fährt:
 
 `while (Serial.available() == 0) {
   // Positionierung der Spiegel abhängig vom Datum
