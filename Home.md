@@ -35,3 +35,12 @@ Für das Upload muss der Port ausgewählt werden. In meinem Fall mit dem Port an
 `/dev/cu.usbmodem1201 (Arduino Uno)`
 
 der unter Tools --> Port ausgewählt werden kann.
+
+
+### Programmstruktur
+Das Programm akzeptiert Eingaben vom USB-Serialport. Solange keine Eingabe erfolgt führt das Programm die Endlosschleife aus, die das aktuelle Datum prüft und ggf. die Position der Schrittmotoren auf die in der Tabelle eingetragenen Positionen fährt:
+
+`while (Serial.available() == 0) {
+  // Positionierung der Spiegel abhängig vom Datum
+}`
+
