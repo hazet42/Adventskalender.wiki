@@ -29,6 +29,8 @@ Für die Schrittmotoren-Board ist zusätzlich aus der Bibliothek das Modul
 `28BYJ-48`
 
 (CheapStepper bei Tyler Henry) zu installieren. Bibliothek --> Suche nach "28BYJ-48" --> Installieren.
+* Achtung: benötigt mindestens Version 0.2.1, ggf. von [GitHub holen](https://github.com/tyhenry/CheapStepper) und manuell installieren.
+* Sollte die Funktion StepperX.off() in der Bibliothek fehlen ist die Version zu alt (diese kam in der Vers 0.2.1 dazu).
 
 Für das Upload muss der Port ausgewählt werden. In meinem Fall mit dem Port an der USB-Schnittstelle des MacBook ist das 
 
