@@ -1,2 +1,3 @@
 1. Fahre auf Referenzposition (noch nicht implementiert)
 2. Korrigiere Tag (implementiert)
+3. Manuelles Verfahren in X-Richtung (implementiert)
